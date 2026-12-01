@@ -8,6 +8,26 @@ author_profile: true
 ## Working Papers
 --- 
 
+### Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement<br/>
+with Dmitry Taubinsky<br/>
+[Draft, December 2026](../files/forecast.pdf)
+
+<details class="paper-abstract" markdown="1">
+<summary>Abstract</summary>
+
+Evaluating product changes using A/B tests, conjoint analyses, and quasi-experiments is time-consuming, expensive, and often still leaves a meaningful margin for error. We develop a statistical framework for using auxiliary forecasts, such as those produced by agentic AI, to augment these empirical analyses. We characterize the optimal use of the forecasts, both in isolation and in combination with empirical estimates. To compare the value of different forecasting methodologies, we introduce \emph{forecast information} as the fraction of the variation in the forecasts attributable to the underlying true values of the product changes, and provide a method for estimating it from a small set of population moments. We show that forecast information is a sufficient statistic for the value of the auxiliary forecasts in prediction and --- under joint normality of true values and forecasts --- in decision making, with higher forecast information implying greater value. We apply our framework to agentic AI forecasts of the impacts of over 1,500 product changes evaluated via A/B tests at Amazon. Forecast information increases with model capability and with access to in-context examples from other A/B tests. Augmenting A/B test estimates with forecasts from a higher-capability model given such examples improves prediction accuracy and decision making as much as increasing each A/B test's sample size by 38 percent and 37 percent, respectively.
+
+### Evaluating A/B Testing Methodologies via Sample Splitting: Theory and Practice
+with James McQueen and Miikka Rokkanen<br/>
+[Draft, December 2026](https://arxiv.org/abs/2512.03366)
+
+<details class="paper-abstract" markdown="1">
+<summary>Abstract</summary>
+
+We develop a theoretical framework for using sample splitting to evaluate A/B testing methodologies when true impacts are unobserved. Because a methodology is applied to only a subset of each test's data, the performance measured under sample splitting generally differs from its full-sample performance. For a broad class of performance criteria for point estimators and decision rules, we construct estimators that are unbiased and consistent for average performance under sample splitting, derive their asymptotic distributions, and provide asymptotically valid confidence intervals for average performance and comparisons across methodologies. We account for dependence across repeated partitions, characterize the bias-variance trade-offs governing split design, and show that some methodologies can be evaluated using only test-level summary statistics. We validate our theoretical results through simulations and apply the framework to historical A/B tests from Amazon, comparing conventional estimators and decision rules with empirical Bayes alternatives. We find that the empirical Bayes posterior mean reduces estimated mean squared error. When decision rules launch the same fraction of changes, the empirical Bayes rule increases the estimated average impact among those launched. These gains occur despite rejection of a distributional implication of the model. We conclude with implementation guidance for practitioners evaluating new estimators and decision rules in large-scale A/B testing programs.
+
+</details>
+
 ### Rewarding Noise: Incentives in Decentralized A/B Testing<br/>
 [Draft, October 2026](https://arxiv.org/abs/2610.19512)
 
@@ -15,17 +35,6 @@ author_profile: true
 <summary>Abstract</summary>
 
 Many firms that run A/B tests struggle with low statistical power, increasing the risk that launch decisions are driven by noise rather than true impact. We argue that in decentralized organizations, low power can reflect misaligned incentives: product teams choose what and how to test on a customer-facing experience to maximize their private reward, while the experience owner sets evaluation rules and launch criteria to optimize the experience. We formalize this interaction via a principal-agent model and show that evaluating tests using raw impact estimates creates a reward to sampling noise. Correctly calibrated posterior-mean evaluation removes this reward and creates a local incentive to reallocate toward fewer, more precise tests of more ambitious ideas. Using data on A/B tests run at Amazon, we document patterns consistent with these model predictions. After an Amazon experience shifted to posterior-mean-based evaluation in 2024, test volume declined while both precision and the dispersion of true impacts increased, more than doubling signal-to-noise ratios. Our results highlight that A/B testing methodologies can shape not only measurement and launch decisions, but which tests are pursued in the first place.
-
-</details>
-
-### Evaluating A/B Testing Methodologies via Sample Splitting: Theory and Practice
-with James McQueen and Miikka Rokkanen<br/>
-[Draft, October 2026](https://arxiv.org/abs/2512.03366)
-
-<details class="paper-abstract" markdown="1">
-<summary>Abstract</summary>
-
-We develop a theoretical framework for sample splitting in A/B testing environments, where data for each test are partitioned into two splits to measure methodological performance when the true impacts of tests are unobserved. We show that sample-split estimators are generally biased for full-sample performance but consistently estimate sample-split analogues of it. We derive their asymptotic distributions, construct valid confidence intervals, and characterize the bias-variance trade-offs underlying sample-split design choices. We validate our theoretical results through simulations and provide implementation guidance for A/B testing products seeking to evaluate new estimators and decision rules.
 
 </details>
 
