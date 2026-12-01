@@ -17,6 +17,8 @@ with Dmitry Taubinsky<br/>
 
 Evaluating product changes using A/B tests, conjoint analyses, and quasi-experiments is time-consuming, expensive, and often still leaves a meaningful margin for error. We develop a statistical framework for using auxiliary forecasts, such as those produced by agentic AI, to augment these empirical analyses. We characterize the optimal use of the forecasts, both in isolation and in combination with empirical estimates. To compare the value of different forecasting methodologies, we introduce \emph{forecast information} as the fraction of the variation in the forecasts attributable to the underlying true values of the product changes, and provide a method for estimating it from a small set of population moments. We show that forecast information is a sufficient statistic for the value of the auxiliary forecasts in prediction and --- under joint normality of true values and forecasts --- in decision making, with higher forecast information implying greater value. We apply our framework to agentic AI forecasts of the impacts of over 1,500 product changes evaluated via A/B tests at Amazon. Forecast information increases with model capability and with access to in-context examples from other A/B tests. Augmenting A/B test estimates with forecasts from a higher-capability model given such examples improves prediction accuracy and decision making as much as increasing each A/B test's sample size by 38 percent and 37 percent, respectively.
 
+</details>
+
 ### Evaluating A/B Testing Methodologies via Sample Splitting: Theory and Practice
 with James McQueen and Miikka Rokkanen<br/>
 [Draft, December 2026](https://arxiv.org/abs/2512.03366)
