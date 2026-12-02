@@ -21,7 +21,7 @@ Evaluating product changes using A/B tests, conjoint analyses, and quasi-experim
 
 ### Evaluating A/B Testing Methodologies via Sample Splitting: Theory and Practice
 with James McQueen and Miikka Rokkanen<br/>
-[Draft, December 2026](../files/sample_split.pdf)
+[Draft, December 2026](https://arxiv.org/abs/2512.03366)
 
 <details class="paper-abstract" markdown="1">
 <summary>Abstract</summary>
