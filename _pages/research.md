@@ -5,28 +5,6 @@ permalink: /research/
 author_profile: true
 ---
 
-<style>
-.paper-tags {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 0.25em;
-  margin-left: 0.35em;
-  vertical-align: middle;
-}
-
-.paper-tags > span {
-  display: inline-block;
-  padding: 0.08em 0.6em;
-  border-radius: 1em;
-  background: rgba(22, 78, 171, 0.10);
-  color: #164eab;
-  font-size: 0.58em;
-  font-weight: 500;
-  line-height: 1.5;
-  white-space: nowrap;
-}
-</style>
-
 ## Working Papers
 --- 
 
@@ -52,7 +30,7 @@ We develop a theoretical framework for using sample splitting to evaluate A/B te
 
 </details>
 
-### Rewarding Noise: Incentives in Decentralized A/B Testing<span class="paper-tags"><span>Empirical Bayes</span><span>Mechanism Design</span><span>A/B Testing</span></span><br/>
+### Rewarding Noise: Incentives in Decentralized A/B Testing
 [Draft, October 2026](https://arxiv.org/abs/2610.19512)
 
 <details class="paper-abstract" markdown="1">
