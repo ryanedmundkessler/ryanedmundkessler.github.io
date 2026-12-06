@@ -5,10 +5,32 @@ permalink: /research/
 author_profile: true
 ---
 
+<style>
+.paper-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.25em;
+  margin-left: 0.35em;
+  vertical-align: middle;
+}
+
+.paper-tags > span {
+  display: inline-block;
+  padding: 0.08em 0.6em;
+  border-radius: 1em;
+  background: rgba(22, 78, 171, 0.10);
+  color: #164eab;
+  font-size: 0.58em;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+</style>
+
 ## Working Papers
 --- 
 
-### Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement<br/>
+### Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement <span class="paper-tags"><span>AI Forecasting</span><span>Decision Theory</span></span><br/>
 with Dmitry Taubinsky<br/>
 [Draft, December 2026](https://arxiv.org/abs/2612.02894)
 
@@ -19,7 +41,7 @@ Evaluating product changes using A/B tests, conjoint analyses, and quasi-experim
 
 </details>
 
-### Evaluating A/B Testing Methodologies via Sample Splitting: Theory and Practice
+### Evaluating A/B Testing Methodologies via Sample Splitting: Theory and Practice <span class="paper-tags"><span>A/B Testing</span><span>Decision Theory</span></span>
 with James McQueen and Miikka Rokkanen<br/>
 [Draft, December 2026](https://arxiv.org/abs/2512.03366)
 
@@ -30,7 +52,7 @@ We develop a theoretical framework for using sample splitting to evaluate A/B te
 
 </details>
 
-### Rewarding Noise: Incentives in Decentralized A/B Testing
+### Rewarding Noise: Incentives in Decentralized A/B Testing <span class="paper-tags"><span>Mechanism Design</span><span>A/B Testing</span></span>
 [Draft, October 2026](https://arxiv.org/abs/2610.19512)
 
 <details class="paper-abstract" markdown="1">
@@ -43,9 +65,9 @@ Many firms that run A/B tests struggle with low statistical power, increasing th
 ## Conference Papers
 --- 
 
-### Robust Estimation of Prior Parameters in Normal-Normal Empirical Bayes
-with Manu Burson <br/>
-Conference on Digital Experimentation (CODE) at MIT (2026) <br/>
+### Robust Estimation of Prior Parameters in Normal-Normal Empirical Bayes <span class="paper-tags"><span>Empirical Bayes</span><span>Robust Statistics</span></span>
+with Manu Burson<br/>
+Conference on Digital Experimentation (CODE) at MIT (2026)<br/>
 [Extended abstract](https://www.amazon.science/publications/robust-estimation-of-prior-parameters-in-normal-normal-empirical-bayes)
 
 <details class="paper-abstract" markdown="1">
@@ -55,9 +77,9 @@ Many large-scale A/B testing systems leverage normal-normal empirical Bayes mode
 
 </details>
 
-### Statistical Power Calculations Revisited: Incorporating Beliefs About Effect Sizes
+### Statistical Power Calculations Revisited: Incorporating Beliefs About Effect Sizes <span class="paper-tags"><span>Decision Theory</span><span>Experimental Design</span></span>
 with Melany Gualavisi and Lorenzo Masoero<br/>
-Conference on Digital Experimentation (CODE) at MIT (2025) <br/>
+Conference on Digital Experimentation (CODE) at MIT (2025)<br/>
 [Extended abstract](https://www.amazon.science/publications/statistical-power-calculations-revisited-incorporating-beliefs-about-effect-sizes)<br/>
 [Recognized as Amazon Science's 7th most-viewed publication in 2025](https://www.amazon.science/blog/the-10-most-viewed-publications-of-2025?utm_campaign=the-10-most-viewed-publications-of-2025&utm_medium=organic-asw&utm_source=linkedin&utm_content=2025-12-31-the-10-most-viewed-publications-of-2025&utm_term=2025-december)
 
@@ -68,8 +90,8 @@ In A/B testing, statistical power depends on both the variance of estimated impa
 
 </details>
 
-### Overcoming the Winner’s Curse: Leveraging Bayesian Inference to Improve Estimates of the Impact of Features Launched via A/B Tests
-Conference on Digital Experimentation (CODE) at MIT (2024) <br/>
+### Overcoming the Winner’s Curse: Leveraging Bayesian Inference to Improve Estimates of the Impact of Features Launched via A/B Tests <span class="paper-tags"><span>Empirical Bayes</span><span>Selection Bias</span></span>
+Conference on Digital Experimentation (CODE) at MIT (2024)<br/>
 [Extended abstract](https://www.amazon.science/publications/overcoming-the-winners-curse-leveraging-bayesian-inference-to-improve-estimates-of-the-impact-of-features-launched-via-a-b-tests)
 
 <details class="paper-abstract" markdown="1">
@@ -82,9 +104,9 @@ Many data-driven companies measure the impact of product groups and allocate res
 ## Published Papers
 --- 
 
-### The Effect of SNAP on the Composition of Purchased Foods: Evidence and Implications<br/>
+### The Effect of SNAP on the Composition of Purchased Foods: Evidence and Implications <span class="paper-tags"><span>Public Economics</span><span>Consumer Behavior</span></span><br/>
 with Justine Hastings and Jesse Shapiro<br/>
-American Economic Journal: Economic Policy 13, no. 3 (2021): 277-315 <br/>
+American Economic Journal: Economic Policy 13, no. 3 (2021): 277-315<br/>
 [Manuscript](../files/snap_nutrition.pdf); [Appendix](../files/nutr_online.pdf)
 
 <details class="paper-abstract" markdown="1">
@@ -97,12 +119,12 @@ We use detailed data from a large retail panel to study the effect of participat
 ## Resting Papers 
 --- 
 
-### Does Punishment Compel Payment? Driver's License Suspensions and Fine Delinquency<br/>
+### Does Punishment Compel Payment? Driver's License Suspensions and Fine Delinquency <span class="paper-tags"><span>Causal Inference</span><span>Public Economics</span></span><br/>
 [Draft, March 2020](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3545324)
 
 <details class="paper-abstract" markdown="1">
 <summary>Abstract</summary> 
-  
+
 Many state and local governments use the threat of driver's license suspension (DLS) to compel the payment of fines and fees. In this paper, I provide the first quasi-experimental evidence on the efficacy of such threats. Using administrative records from the City of Chicago, I estimate the effect of receiving a threat of DLS on the payment of traffic fines. To isolate the causal effect of receiving a threat, I exploit cross-sectional variation in exposure to a change in the enforcement of DLS policy in a fuzzy difference-in-differences research design. Receiving a threat of DLS increases traffic fine payment by $658 on average over the four years following receipt, representing 40 percent of the average traffic fine debt among drivers in my sample. The effect is significantly smaller among drivers with vehicles registered to higher-poverty ZIP Codes. My estimates suggest that eliminating DLS for the non-payment of traffic fines would reduce annual traffic fine revenue in the city by 4.5 percent. 
 
 </details>
