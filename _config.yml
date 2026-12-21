@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Ryan Kessler"
 title_separator          : "-"
 name                     : &name "Ryan Kessler"
-description              : &description "Principal Economist at Amazon working on applied statistics, econometrics, and large-scale experimentation."
+description              : &description "Principal Economist at Amazon leading work on large-scale experimentation and evidence-based decision making."
 url                      : https://ryanedmundkessler.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ryanedmundkessler/ryanedmundkessler.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Ryan Kessler"
   avatar           : "profile.jpg"
-  bio              : "Principal Economist at Amazon working on applied statistics, econometrics, and large-scale experimentation"
+  bio              : "Principal Economist at Amazon leading work on large-scale experimentation and evidence-based decision making"
   location         : "Seattle, WA"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
