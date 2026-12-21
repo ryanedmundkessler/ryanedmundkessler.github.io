@@ -14,7 +14,7 @@
 
 - id: rewarding-noise
   title: "Rewarding Noise: Incentives in Decentralized A/B Testing"
-  description: "How A/B tests are evaluated shapes not only estimated impacts and launch decisions, but also what gets tested in the first place."
+  description: "How to evaluate A/B tests while accounting for effects on what gets tested in the first place."
   publication: "Draft · Oct 2026"
   url: "https://arxiv.org/abs/2610.19512"
 
