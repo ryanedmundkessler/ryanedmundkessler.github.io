@@ -1,0 +1,57 @@
+{% assign featured_papers = site.data.featured_research %}
+{% if featured_papers and featured_papers.size > 0 %}
+<section class="featured-research" aria-labelledby="featured-research-heading">
+  <div class="featured-research__heading-row">
+    <h2 id="featured-research-heading">Featured Research</h2>
+    {% if featured_papers.size > 1 %}
+    <button class="featured-research__next" type="button" aria-label="Show next featured paper" hidden>
+      Next <span aria-hidden="true">→</span>
+    </button>
+    {% endif %}
+  </div>
+
+  <div class="featured-research__stage" aria-live="polite">
+    {% for paper in featured_papers %}
+    <article class="featured-paper" data-featured-paper="{{ paper.id }}"{% unless forloop.first %} hidden{% endunless %}>
+      <div class="featured-paper__meta">
+        <span>{{ paper.publication }}</span>
+      </div>
+      <h3>{{ paper.title }}</h3>
+      <p class="featured-paper__description">{{ paper.description }}</p>
+      <div class="featured-paper__footer">
+        {% if paper.coauthors %}<span>{{ paper.coauthors }}</span>{% endif %}
+        <a href="{{ paper.url }}">Read the paper <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="featured-research__announcement" aria-live="polite"></p>
+</section>
+
+<script>
+(function () {
+  var section = document.querySelector(".featured-research");
+  if (!section) return;
+
+  var papers = section.querySelectorAll("[data-featured-paper]");
+  var button = section.querySelector(".featured-research__next");
+  var announcement = section.querySelector(".featured-research__announcement");
+  var current = 0;
+
+  if (!button || papers.length < 2) return;
+  button.hidden = false;
+
+  button.addEventListener("click", function () {
+    var next = (current + 1) % papers.length;
+    var i;
+
+    for (i = 0; i < papers.length; i += 1) {
+      papers[i].hidden = i !== next;
+    }
+
+    current = next;
+    announcement.textContent = "Now showing: " + papers[current].querySelector("h3").textContent;
+  });
+}());
+</script>
+{% endif %}

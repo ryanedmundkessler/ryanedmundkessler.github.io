@@ -154,3 +154,132 @@
     margin-bottom: 0.5rem;
   }
 }
+
+.featured-research {
+  margin: 3rem 0 1.5rem;
+}
+
+.featured-research__heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+
+  h2 {
+    margin: 0;
+    color: #f0f6fc;
+    font-size: 1.05rem;
+    letter-spacing: -0.01em;
+  }
+}
+
+.featured-research__next {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.4rem 0.58rem;
+  color: #a9cfff;
+  background: transparent;
+  border: 1px solid #34506b;
+  border-radius: 5px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.72rem;
+
+  &:hover {
+    color: #f0f6fc;
+    background: #121e2b;
+    border-color: #496b8b;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #79c0ff;
+    outline-offset: 3px;
+  }
+
+  span {
+    font-size: 0.9rem;
+    line-height: 1;
+  }
+}
+
+.featured-paper {
+  padding: 1.45rem 1.55rem 1.25rem;
+  background: linear-gradient(105deg, rgba(31, 111, 235, 0.055), transparent 55%), #111820;
+  border: 1px solid #303d4a;
+  border-left: 3px solid #3d85c9;
+  border-radius: 5px;
+
+  &[hidden] {
+    display: none;
+  }
+
+  h3 {
+    max-width: 690px;
+    margin: 0.42rem 0 0.65rem;
+    color: #f0f6fc;
+    font-size: 1.28rem;
+    line-height: 1.3;
+    letter-spacing: -0.018em;
+  }
+}
+
+.featured-paper__meta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+  color: #8b949e;
+  font-size: 0.68rem;
+}
+
+.featured-paper__description {
+  max-width: 710px;
+  margin: 0 0 1.15rem;
+  color: #b8c2cc;
+  font-size: 0.91rem;
+  line-height: 1.65;
+}
+
+.featured-paper__footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.75rem;
+  color: #8b949e;
+  border-top: 1px solid #222f3b;
+  font-size: 0.72rem;
+
+  a {
+    flex: 0 0 auto;
+    margin-left: auto;
+    font-weight: 600;
+    text-decoration: none;
+  }
+}
+
+.featured-research__announcement {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media screen and (max-width: 600px) {
+  .featured-paper {
+    padding: 1.2rem;
+  }
+
+  .featured-paper__meta,
+  .featured-paper__footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+}
