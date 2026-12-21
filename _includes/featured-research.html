@@ -12,7 +12,7 @@
 
   <div class="featured-research__stage" aria-live="polite">
     {% for paper in featured_papers %}
-    <article class="featured-paper" data-featured-paper="{{ paper.id }}"{% unless forloop.first %} hidden{% endunless %}>
+    <article class="featured-paper" data-featured-paper="{{ paper.id }}"{% unless forloop.first %} hidden style="display: none;"{% endunless %}>
       <div class="featured-paper__meta">
         <span>{{ paper.publication }}</span>
       </div>
@@ -47,6 +47,7 @@
 
     for (i = 0; i < papers.length; i += 1) {
       papers[i].hidden = i !== next;
+      papers[i].style.display = i !== next ? "none" : "";
     }
 
     current = next;
