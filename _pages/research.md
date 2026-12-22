@@ -40,7 +40,7 @@ Many firms that run A/B tests struggle with low statistical power, increasing th
 
 </details>
 
-## Published and Conference Papers
+## Journal and Conference Papers
 --- 
 
 ### Robust Estimation of Prior Parameters in Normal-Normal Empirical Bayes
