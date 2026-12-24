@@ -10,7 +10,8 @@ author_profile: true
 
 ### Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement<br/>
 with Dmitry Taubinsky<br/>
-[Draft, December 2026](https://arxiv.org/abs/2612.02894)
+[Draft, December 2026](https://arxiv.org/abs/2612.02894)<br/>
+[NBER Working Paper #36129](https://www.nber.org/papers/w36129) 
 
 <details class="paper-abstract" markdown="1">
 <summary>Abstract</summary>
