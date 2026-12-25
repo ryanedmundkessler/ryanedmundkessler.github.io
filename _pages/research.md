@@ -10,8 +10,7 @@ author_profile: true
 
 ### Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement<br/>
 with Dmitry Taubinsky<br/>
-[arXiv Working Paper, December 2026](https://arxiv.org/abs/2612.02894)<br/>
-[NBER Working Paper, December 2026](https://www.nber.org/papers/w36129) 
+[Draft, December 2026](https://www.nber.org/papers/w36129) 
 
 <details class="paper-abstract" markdown="1">
 <summary>Abstract</summary>
@@ -22,7 +21,7 @@ Evaluating product changes using A/B tests, conjoint analyses, and quasi-experim
 
 ### Evaluating A/B Testing Methodologies via Sample Splitting: Theory and Practice
 with James McQueen and Miikka Rokkanen<br/>
-[arXiv Working Paper, December 2026](https://arxiv.org/abs/2512.03366)
+[Draft, December 2026](https://arxiv.org/abs/2512.03366)
 
 <details class="paper-abstract" markdown="1">
 <summary>Abstract</summary>
@@ -32,7 +31,7 @@ We develop a theoretical framework for using sample splitting to evaluate A/B te
 </details>
 
 ### Rewarding Noise: Incentives in Decentralized A/B Testing
-[arXiv Working Paper, October 2026](https://arxiv.org/abs/2610.19512)
+[Draft, October 2026](https://arxiv.org/abs/2610.19512)
 
 <details class="paper-abstract" markdown="1">
 <summary>Abstract</summary>
